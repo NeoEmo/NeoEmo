@@ -1,5 +1,7 @@
-## Hi there 👋
+![Java](https://img.shields.io/badge/Java-orange?logo=java&logoColor=white)
 
+
+## Hi there 👋
 <!--
 **NeoEmo/NeoEmo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
