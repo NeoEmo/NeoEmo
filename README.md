@@ -8,9 +8,13 @@
 ### What I study now:
 [![My Skills](https://skillicons.dev/icons?i=docker,bash,kotlin,hibernate,figma)](https://skillicons.dev)
 ### What I want to learn:
-[![My Skills](https://skillicons.dev/icons?i=androidstudio,ktor,py,js,react,cs,cpp,unity,unreal)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=androidstudio,ktor)](https://skillicons.dev)
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/48/Lisp_logo.svg" width="48" height="48" style="border-radius: 10px; background-color: #2f3136; padding: 5px; vertical-align: center;" alt="Lisp" title="Lisp">
+[![My Skills](https://skillicons.dev/icons?i=py,js,react,cs,cpp,unity,unreal)](https://skillicons.dev)
 
-
+`
+I think one icon is sus 🧐
+`
 <!--
 **NeoEmo/NeoEmo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
