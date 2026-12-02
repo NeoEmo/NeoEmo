@@ -1,4 +1,7 @@
 ## Hi there 👋
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=14&pause=1&multiline=true&width=435&height=85&separator=%3C&lines=public+static+void+main%28String%5B%5D+args%29+%7B%3C%C2%A0%20%20%20String+msg+%3D+%22Hello+world!%22;%3C%C2%A0%20%20%20System.out.println%28msg%29;%3C%7D)](https://git.io/typing-svg)
+
 ### My Stack:
 [![My Skills](https://skillicons.dev/icons?i=css,html,tailwind,java,spring,gradle,maven)](https://skillicons.dev)
 ### My OS family:
