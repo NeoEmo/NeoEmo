@@ -1,7 +1,16 @@
-![Java](https://img.shields.io/badge/Java-orange?logo=java&logoColor=white)
-
-
 ## Hi there 👋
+### My Stack:
+[![My Skills](https://skillicons.dev/icons?i=css,html,tailwind,java,spring,gradle,maven)](https://skillicons.dev)
+### My OS family:
+[![My Skills](https://skillicons.dev/icons?i=linux,mint,ubuntu,kali,windows)](https://skillicons.dev)
+### My dev Software:
+[![My Skills](https://skillicons.dev/icons?i=git,github,idea,obsidian,vscode,postman)](https://skillicons.dev)
+### What I study now:
+[![My Skills](https://skillicons.dev/icons?i=docker,bash,kotlin,hibernate,figma)](https://skillicons.dev)
+### What I want to learn:
+[![My Skills](https://skillicons.dev/icons?i=androidstudio,ktor,py,js,react,cs,cpp,unity,unreal)](https://skillicons.dev)
+
+
 <!--
 **NeoEmo/NeoEmo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
