@@ -4,8 +4,6 @@
 
 </div>
 
----
-
 My name is Daniil,
 I live in St Petersburg. I’m studying at Hexlet while working.
 It all started as a way to cope with burnout at work, but by now I’ve already learned Spring Boot and am gradually learning Kotlin. =)
